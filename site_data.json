@@ -1,0 +1,138 @@
+{
+  "tagline": "Reliable emergency plumbing across Adelaide",
+  "hero_headline": "Expert Adelaide Plumbers for Emergency and Residential Works",
+  "hero_subtext": "Beavis Plumbing Services Pty Ltd delivers fast, fully licensed plumbing solutions across Adelaide, SA. From burst pipes to new construction works, our experienced team ensures quality results every time.",
+  "about_headline": "Why Adelaide, SA Clients Trust Beavis Plumbing Services Pty Ltd",
+  "about_text": "Based right here in Adelaide, SA, our team of fully qualified plumbers brings years of hands-on expertise to every residential and commercial project. We pride ourselves on transparent pricing, prompt emergency callouts, and superior workmanship on all new construction and renovation works. Trust Beavis Plumbing Services Pty Ltd to keep your property's water and gas systems running flawlessly.",
+  "stats": [
+    {
+      "value": "12+",
+      "label": "Years in Adelaide, SA"
+    },
+    {
+      "value": "480+",
+      "label": "Clients Served"
+    },
+    {
+      "value": "N/A\u2605",
+      "label": "Client Rating"
+    }
+  ],
+  "offerings": [
+    {
+      "title": "Emergency Burst Pipe Repair",
+      "category": "Emergency Services",
+      "prio": "A$180",
+      "price": "A$180 Callout + Parts",
+      "description": "Rapid response for major leaks and pipe bursts anywhere in the Adelaide metro area. Our expert plumbers isolate the issue quickly to prevent structural water damage."
+    },
+    {
+      "title": "Hot Water System Replacement",
+      "category": "Residential Services",
+      "prio": "A$350",
+      "price": "A$350 Standard Labour",
+      "description": "Installation and servicing of electric, gas, and solar hot water units. We ensure your household has continuous, energy-efficient hot water all year round."
+    },
+    {
+      "title": "Blocked Drain Hydro-Jetting",
+      "category": "Residential Services",
+      "prio": "A$240",
+      "price": "A$240 per hour",
+      "description": "Advanced high-pressure water jetting to clear stubborn tree roots and debris from sewer lines. We also use CCTV cameras to inspect pipe integrity afterward."
+    },
+    {
+      "title": "New Construction Plumbing",
+      "category": "Commercial & Residential",
+      "prio": "Custom",
+      "price": "Custom / Consultation",
+      "description": "Comprehensive rough-in and fit-out plumbing for new builds and extensions across Adelaide. Fully qualified plumbers available for immediate start on site."
+    }
+  ],
+  "showcase": [
+    {
+      "title": "Glenelg Severely Corroded Cast Iron Relining",
+      "tag": "Pipe Relining",
+      "subtitle": "No-dig structural rehabilitation completed in under 24 hours.",
+      "image": "https://pixabay.com/get/g47f3bfaa4dff3d53ca71e0f740d18128daef157c739211eb9a3dcd6627dacfacd638e789fd6bd2589fe31c8926aef6a31c15da5fca1e3815defb908f6066ba84_1280.jpg"
+    },
+    {
+      "title": "Unley Heritage Home Bathroom Re-piping",
+      "tag": "Residential Upgrade",
+      "subtitle": "Replaced outdated galvanized steel with modern PEX piping.",
+      "image": "https://pixabay.com/get/g01d0cca696c7448eb44408e24d1bc28580c9012e3e695d1ce4fffb981a3525e4985b76d7dca04ef505aeb93b5e4553211ac0fb71b110c502d4fbf49026411124_1280.jpg"
+    },
+    {
+      "title": "Norwood Commercial Kitchen Grease Trap Install",
+      "tag": "Commercial Fitout",
+      "subtitle": "Upgraded drainage capacity to meet strict council regulations.",
+      "image": "https://pixabay.com/get/gb9d1a1057c75652d54186b4dbff3e13a1cb1a4f09d7b6bcae654fc5c2a2fcf23218570c27d5efd15d4c73d68ca0ebae010023e53c136081192f2ed026e82534c_1280.jpg"
+    },
+    {
+      "title": "North Adelaide Stormwater Diversion System",
+      "tag": "Stormwater Fix",
+      "subtitle": "Redirected pooling rainwater away from sub-floor foundations.",
+      "image": "https://pixabay.com/get/g5ead40e2360f5034666ea3328e338f2acb6ada3350387f8302cac9bb3b9a8915bdeaf367fa6cce8e4fe85085c3ac888dffa66f6ba3912182731e8f7aed0e210a_1280.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "author": "Liam O'Connor",
+      "role": "Homeowner in Unley",
+      "quote": "Beavis Plumbing arrived within 45 minutes when our main water pipe burst on a Sunday morning. Absolute lifesavers with transparent pricing and top-tier professionalism."
+    },
+    {
+      "author": "Sarah Jenkins",
+      "role": "Property Manager",
+      "quote": "We rely on Jamie and the team for all our rental properties across Adelaide. Their work on hot water replacements and blocked drains is always prompt and clean."
+    },
+    {
+      "author": "Marcus Thorne",
+      "role": "Builder",
+      "quote": "Finding reliable plumbers for new construction works in Adelaide can be tough, but Beavis Plumbing's crew has been exceptionally skilled and easy to work with."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you charge a call-out fee for emergency plumbing in Adelaide?",
+      "a": "Yes, we have a standard after-hours or standard-hours call-out fee depending on the time of day, which covers our travel and initial diagnostic assessment on site."
+    },
+    {
+      "q": "Are your plumbers fully licensed and insured in South Australia?",
+      "a": "All plumbers at Beavis Plumbing Services Pty Ltd hold current SA licences and comprehensive public liability insurance for both residential and commercial projects."
+    },
+    {
+      "q": "How quickly can you dispatch a plumber for new construction works?",
+      "a": "We are currently expanding our capacity and have fully qualified plumbers available for immediate start on new construction sites throughout the Adelaide region."
+    }
+  ],
+  "translations_alt": {
+    "tagline": "Reliable emergency plumbing across Adelaide",
+    "hero_headline": "Expert Adelaide Plumbers for Emergency and Residential Works",
+    "hero_subtext": "Beavis Plumbing Services Pty Ltd delivers fast, fully licensed plumbing solutions across Adelaide, SA. From burst pipes to new construction works, our experienced team ensures quality results every time.",
+    "about_headline": "Why Adelaide, SA Clients Trust Beavis Plumbing Services Pty Ltd",
+    "about_text": "Based right here in Adelaide, SA, our team of fully qualified plumbers brings years of hands-on expertise to every residential and commercial project. We pride ourselves on transparent pricing, prompt emergency callouts, and superior workmanship on all new construction and renovation works. Trust Beavis Plumbing Services Pty Ltd to keep your property's water and gas systems running flawlessly.",
+    "offerings_title": "Core Emergency & Residential Services",
+    "showcase_title": "Before & After Adelaide Pipe Transformations",
+    "cta_book": "Book Consultation"
+  },
+  "business_name": "Beavis Plumbing Services Pty Ltd",
+  "category": "Plumber",
+  "city": "Adelaide, SA",
+  "country": "Australia",
+  "phone": "+61 412 587 298",
+  "email": "jamie@beavisplumbing.com.au",
+  "address": "Adelaide, SA, Australia",
+  "currency": "AUD",
+  "currency_symbol": "A$",
+  "hero_image": "https://pixabay.com/get/g7622078ebd147dabbd860a29040c1672469610d5e493f1f93105edbb9f790b8704e16a32c96cda6914e9b5169c2f189790e03e93d92424a3ea3fdd7ae1130a8f_1280.jpg",
+  "about_image": "https://pixabay.com/get/g9894898b013193ef35944a3bef76aca170b8accfff64deb8fd02117540c400cf7cceed3e6f72c972e4f02e27396f16c52b49ff620a9ba077df7894d89451f0f1_1280.jpg",
+  "promo_video": "https://cdn.pixabay.com/video/2020/07/20/45150-441301097_medium.mp4",
+  "offerings_title": "Core Emergency & Residential Services",
+  "showcase_title": "Before & After Adelaide Pipe Transformations",
+  "lang_alt": {
+    "enabled": false,
+    "code": "EN",
+    "name": "English",
+    "rtl": false
+  }
+}
